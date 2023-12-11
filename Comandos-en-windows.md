@@ -1,1 +1,1 @@
-[Para gestionar usuarios en windows (Básico)](netplwiz)
+Para gestionar usuarios en windows (Básico)
